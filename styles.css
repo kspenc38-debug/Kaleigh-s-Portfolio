@@ -1,7 +1,39 @@
 /* CSS by Kaleigh Spence*/
 /* Color Palette- Adobe Color*/
 
-/* Global (base MONILE FIRST */
+/* Global (base MOBILE FIRST */
 body {
-    background-color:aquamarine;
+    background-color:white;
+    color: maroon
+}
+
+/* Top Navigation Banner*/
+.top-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: pink;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.top-banner nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.top-banner nav a {
+  color: maroon;
+  text-decoration: none;
+}
+
+.top-banner nav a:hover {
+    color: black;
+    text-decoration: underline;
 }
