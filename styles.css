@@ -140,6 +140,116 @@ body {
     border-radius: 10px;
 }
 
+.projects-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+.projects-intro {
+    background-color: pink;
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.projects-intro h1 {
+    color:#660033;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.projects-intro p {
+    color:#660033;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-category {
+    background-color: pink;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.category-heading {
+    margin-bottom: 25px;
+}
+
+.category-heading h2 {
+    color:#660033;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.category-headng > p:last-child {
+    line-height: 1.6;
+    max-width: 750px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: pink;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3 ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color:#660033;
+    font-size: 29px;
+    margin: 0;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.project-info .project-skills { 
+    color:#660033;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.pdf-link {
+    display: inline-block;
+    background-color: #660033;
+    color:pink;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.pdf-link:hover {
+    background-color: white;
+    color:#660033;
+}
+
 @media (max-width: 768px) {
 
     .about-page {
@@ -161,6 +271,22 @@ body {
     }
     .personal-images {
         grid-template-columns: 1fr;
+    }
+
+    .projects-page {
+        padding: 20px;
+    }
+
+    .projects-category {
+        padding: 25px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-intro h1 {
+        font-size: 30px;
     }
 }
 
