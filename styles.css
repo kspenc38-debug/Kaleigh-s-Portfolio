@@ -252,6 +252,90 @@ body {
     color:#660033;
 }
 
+.resume-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+.resume-intro {
+    background-color: pink;
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.resume-intro h1 {
+    color:#660033;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.resume-intro p {
+    line-height: 1.7;
+}
+
+.resume-box {
+    background-color: pink;
+    color:#660033;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.resume-box h2 {
+    color:#660033;
+    font-size: 30px;
+    margin: 8px;
+}
+
+.resume-box h3 {
+    color:#660033;
+    font-size: 20px;
+}
+
+.resume-box p {
+    line-height: 1.7;
+}
+
+.resume-item {
+    background-color: pink;
+    color:#660033;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.resume-item: last-child {
+    margin-bottom: 0;
+}
+
+.resume-subtitle {
+    font-weight: bold;
+}
+
+.resume-skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.resume-skills > div {
+    background-color: pink;
+    color:#660033;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.resume-skills h3 {
+    margin-top: 0;
+}
+
+.resume-skills p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
 @media (max-width: 768px) {
 
     .about-page {
@@ -294,6 +378,23 @@ body {
     }
 
     .project-intro h1 {
+        font-size: 30px;
+    }
+
+    .resume-page {
+        padding: 20px;
+    }
+
+    .resume-intro,
+    .resume-box {
+        padding: 25px;
+    }
+
+    .resume-skills {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-intro h1 {
         font-size: 30px;
     }
 }
