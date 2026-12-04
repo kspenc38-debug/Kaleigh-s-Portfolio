@@ -252,6 +252,22 @@ body {
     color:#660033;
 }
 
+.linkedin-link {
+        display: inline-block;
+    background-color: #660033;
+    color:pink;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.linkedin-link:hover {
+    background-color: white;
+    color:#660033;
+}
+
 .resume-page {
     max-width: 1200px;
     margin: 0 auto;
@@ -306,7 +322,7 @@ body {
     margin-bottom: 25px;
 }
 
-.resume-item: last-child {
+.resume-item:last-child {
     margin-bottom: 0;
 }
 
@@ -334,6 +350,64 @@ body {
 .resume-skills p {
     font-size: 14px;
     margin: 8px 0;
+}
+
+.contact-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+.contact-intro {
+    background-color: pink;
+    padding: 45px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.contact-intro h1 {
+    color:#660033;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.contact-intro p {
+    line-height: 1.7;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background-color: pink;
+    color:#660033;
+    padding: 30px;
+    border-radius: 12px;
+
+}
+
+.contact-card h2 {
+    color:#660033;
+    font-size: 24px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.contact-card a {
+    color:#660033;
+    font-weight: bold;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+Contact-card a:hover {
+    color: white;
 }
 
 @media (max-width: 768px) {
@@ -396,6 +470,22 @@ body {
 
     .resume-intro h1 {
         font-size: 30px;
+    }
+
+    .contact-page {
+        padding: 20px;
+    }
+
+    .contact-intro {
+        padding: 30px;
+    }
+
+    .contact-intro h1 {
+        font-size: 30px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
     }
 }
 
