@@ -5,6 +5,7 @@
 body {
     background-color:#660033;
     color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 /* Top Navigation Banner*/
@@ -166,10 +167,7 @@ body {
 }
 
 .projects-intro p {
-    color:#660033;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    color: white;
 }
 
 .project-category {
