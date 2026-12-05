@@ -39,6 +39,11 @@ body {
     text-decoration: underline;
 }
 
+.logo {
+    color:#660033;
+    font-weight: bold;
+}
+
 .about-page {
     max-width: 1200px;
     margin:0 auto;
